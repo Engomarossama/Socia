@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Socia - Connect. Share. Belong.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">Socia.</h1>
+<button id="themeButton">🌙 الوضع الليلي</button>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#">استكشاف</a>
+            <a href="#">الرسائل</a>
+            <a href="#">حسابي</a>
+        </nav>
+    </header>
+
+    <main class="container">
+<section class="profile">
+
+    <div class="profile-image">
+        <img id="profileImage"
+             src="https://via.placeholder.com/120"
+             alt="الصورة الشخصية">
+
+        <label for="imageUpload">تغيير الصورة</label>
+        <input type="file" id="imageUpload" accept="image/*" hidden>
+    </div>
+
+    <div class="profile-info">
+        <h2 id="profileUsername">مستخدم Socia</h2>
+
+        <p id="profileBio">أهلاً بيكم في حسابي على Socia 👋</p>
+
+        <div class="profile-stats">
+            <span><strong id="postCount">0</strong> منشور</span>
+            <span><strong>0</strong> متابع</span>
+            <span><strong>0</strong> أتابع</span>
+        </div>
+
+        <button id="editProfile">تعديل الملف الشخصي</button>
+    </div><div class="privacy-setting">
+    <label for="privacyToggle">خصوصية الحساب:</label>
+
+    <select id="privacyToggle">
+        <option value="public">عام 🌍</option>
+        <option value="private">خاص 🔒</option>
+    </select>
+</div>
+
+</section>
+        <section class="welcome">
+            <h2>أهلاً بك في Socia 👋</h2>
+            <p>مساحتك للتواصل ومشاركة لحظاتك.</p>
+        </section><section class="profile">
+    <h3>ملفي الشخصي</h3>
+
+    <div class="profile-picture">
+        <img id="profileImage"
+             src="https://placehold.co/100x100"
+             alt="الصورة الشخصية">
+    </div>
+
+    <label for="imageInput">الصورة الشخصية (اختياري)</label>
+    <input type="file" id="imageInput" accept="image/*">
+
+    <label for="username">اسم المستخدم</label>
+    <input type="text" id="username" placeholder="اكتب اسم المستخدم">
+
+    <label for="bio">النبذة الشخصية</label>
+    <textarea id="bio" placeholder="عرف الناس بنفسك..."></textarea>
+
+    <label class="privacy-option">
+        <input type="checkbox" id="privateAccount">
+        حساب خاص 🔒
+    </label>
+
+    <button id="saveProfile">حفظ التعديلات</button>
+</section>
+
+        <section class="create-post">
+            <h3>شارك أفكارك مع المجتمع</h3>
+
+<textarea placeholder="بماذا تفكر اليوم؟"></textarea>
+
+<div class="media-upload">
+    <label for="postMedia">📷 إضافة صورة أو فيديو</label>
+    <input
+        type="file"
+        id="postMedia"
+        accept="image/*,video/*"
+        hidden
+    >
+    <p id="mediaName">لم يتم اختيار ملف</p>
+</div><div id="mediaPreview"></div>
+
+<button>نشر</button>
+        </section>
+<section class="discover">
+    <h3>اكتشف أشخاصًا 👥</h3>
+    <div id="usersList"></div>
+</section><section class="messages">
+    <h3>💬 رسائل Socia</h3>
+
+    <div class="messages-container">
+
+        <div class="conversations">
+            <h4>المحادثات</h4>
+            <div id="conversationsList"></div>
+        </div>
+
+        <div class="chat-area">
+            <div id="chatHeader">
+                اختر محادثة للبدء
+            </div>
+
+            <div id="chatMessages"></div>
+
+            <div class="message-input-area">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="اكتب رسالتك..."
+                >
+
+                <button id="sendMessage">
+                    إرسال
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>ٍ
+        <section class="feed">
+            <h3>آخر المنشورات</h3>
+
+            <article class="post">
+                <h4>مستخدم Socia</h4>
+                <p>أهلاً بالعالم! دي أول تجربة ليا على Socia 🚀</p>
+                <button>❤️ إعجاب</button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
